@@ -1,0 +1,9 @@
+---
+const { quote = "Vital Kauai held me in clarity and care — a return to the body, and a remembering of what is true.", name = "Guest", role = "Immersion participant" } = Astro.props;
+---
+<div class="reveal rounded-3xl border border-sand/10 bg-sand/5 p-8 md:p-10 shadow-soft">
+  <p class="font-serif text-xl md:text-2xl text-sand leading-snug">“{quote}”</p>
+  <div class="mt-6 text-sm text-mist/70">
+    <span class="text-sand/80">{name}</span> • {role}
+  </div>
+</div>

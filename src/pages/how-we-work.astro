@@ -1,0 +1,96 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Nav from "../components/Nav.astro";
+import Footer from "../components/Footer.astro";
+import Section from "../components/Section.astro";
+import CTA from "../components/CTA.astro";
+---
+
+<BaseLayout title="How We Work • Vital Kauai" description="How to work with Vital Kauai — a high-touch, highly customized immersion arc." canonical="/how-we-work/">
+  <div class="grain">
+    <Nav />
+    <main class="pt-20">
+      <section class="relative overflow-hidden">
+        <div class="absolute inset-0 opacity-70"
+             style="background:
+               radial-gradient(900px 520px at 20% 10%, rgba(200,178,122,.10), transparent 55%),
+               radial-gradient(900px 520px at 85% 0%, rgba(207,216,214,.08), transparent 58%),
+               linear-gradient(180deg, rgba(11,31,23,0.88) 0%, rgba(18,22,23,0.88) 100%),
+               url('/assets/images/how-placeholder.jpg');
+               background-size: cover;
+               background-position: center;">
+        </div>
+        <div class="relative mx-auto max-w-6xl px-5 py-20 md:py-28">
+          <div class="reveal text-xs uppercase tracking-[0.32em] text-mist/70">Work With Us</div>
+          <h1 class="reveal mt-5 font-serif text-5xl md:text-6xl text-sand">How We Work</h1>
+          <p class="reveal mt-6 text-lg md:text-xl text-mist/80 max-w-3xl">
+            Whole being: body, mind, spirit — held in nature (Kauai) through a highly customized immersion with ongoing pre‑ and post‑support.
+          </p>
+        </div>
+      </section>
+
+      <Section eyebrow="Core" title="High-Touch, Highly Customized" subtitle="A coherent arc that meets each person where they are — with preparation, immersion, and integration support.">
+        <div class="grid gap-6 md:grid-cols-3">
+          {[
+            ["Whole Being","Body, mind, spirit held together — coherence is the aim."],
+            ["Customized Arc","Each immersion is crafted to match readiness, intention, and need."],
+            ["Integration Support","Ongoing pre + post support so the work lands in life."]
+          ].map(([t,d]) => (
+            <div class="reveal rounded-3xl border border-sand/10 bg-basalt/35 p-7 shadow-soft">
+              <div class="font-serif text-xl text-sand">{t}</div>
+              <p class="mt-3 text-sm text-mist/75 leading-relaxed">{d}</p>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      <Section eyebrow="Offerings" title="Ways We Serve" subtitle="Individual, relational, and community paths — held by the stewards and our practitioner network.">
+        <div class="grid gap-6 md:grid-cols-2">
+          <div class="reveal rounded-3xl border border-sand/10 bg-sand/5 p-8 shadow-soft">
+            <div class="font-serif text-2xl text-sand">Rachel</div>
+            <p class="mt-3 text-mist/75 leading-relaxed">Private sessions • Women's work • Group containers (placeholder)</p>
+          </div>
+          <div class="reveal rounded-3xl border border-sand/10 bg-sand/5 p-8 shadow-soft">
+            <div class="font-serif text-2xl text-sand">Josh</div>
+            <p class="mt-3 text-mist/75 leading-relaxed">Private sessions • Men's work • Stewardship + systems (placeholder)</p>
+          </div>
+          <div class="reveal md:col-span-2 rounded-3xl border border-sand/10 bg-basalt/35 p-8 shadow-soft">
+            <div class="font-serif text-2xl text-sand">Couples / Polarity Work</div>
+            <p class="mt-3 text-mist/75 leading-relaxed">
+              Divine masculine / divine feminine polarity. Couples work held by both of us. (Placeholder — we’ll refine.)
+            </p>
+          </div>
+        </div>
+      </Section>
+
+      <Section eyebrow="Journey" title="The Steps" subtitle="Simple. Clear. Deep.">
+        <div class="reveal rounded-3xl border border-sand/10 bg-basalt/35 p-9 shadow-soft">
+          <ol class="grid gap-6 md:grid-cols-4 text-mist/75">
+            {[
+              ["1. Inquiry","A first conversation to clarify fit, readiness, and intention."],
+              ["2. Readiness","Forms, protocols, and preparation that creates safety and coherence."],
+              ["3. Immersion","A week-long arc of practices, ceremony, and nature."],
+              ["4. Integration","Aftercare support and continued stewardship so the work lands."]
+            ].map(([t,d]) => (
+              <li class="reveal">
+                <div class="font-serif text-xl text-sand">{t}</div>
+                <p class="mt-2 text-sm leading-relaxed">{d}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </Section>
+
+      <section class="mx-auto max-w-6xl px-5 pb-20">
+        <CTA />
+      </section>
+
+      <Footer />
+    </main>
+
+    <script type="module" is:inline>
+      import { initReveal } from "../components/motion.js";
+      initReveal();
+    </script>
+  </div>
+</BaseLayout>

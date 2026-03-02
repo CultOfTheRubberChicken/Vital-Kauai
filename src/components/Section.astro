@@ -1,0 +1,14 @@
+---
+const { id, eyebrow, title, subtitle, align = "left" } = Astro.props;
+const alignClass = align === "center" ? "text-center" : "text-left";
+---
+<section id={id} class="mx-auto max-w-6xl px-5 py-16 md:py-20">
+  <div class={["reveal", alignClass].join(" ")}>
+    {eyebrow && <div class="text-xs uppercase tracking-[0.28em] text-mist/60">{eyebrow}</div>}
+    {title && <h2 class="mt-3 font-serif text-3xl md:text-4xl text-sand">{title}</h2>}
+    {subtitle && <p class="mt-4 text-base md:text-lg text-mist/75 max-w-3xl mx-auto">{subtitle}</p>}
+  </div>
+  <div class="mt-10">
+    <slot />
+  </div>
+</section>

@@ -1,0 +1,20 @@
+---
+import "../styles/global.css";
+const { title = "Vital Kauai", description = "World-Class Transformation Rooted in Nature", canonical = "/" } = Astro.props;
+const url = new URL(canonical, Astro.site);
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url.toString()} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body class="font-sans antialiased">
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,160 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Nav from "../components/Nav.astro";
+import Footer from "../components/Footer.astro";
+import Section from "../components/Section.astro";
+import PillarCard from "../components/PillarCard.astro";
+import Testimonial from "../components/Testimonial.astro";
+import CTA from "../components/CTA.astro";
+---
+
+<BaseLayout title="Vital Kauai" description="World-Class Transformation Rooted in Nature" canonical="/">
+  <div class="grain">
+    <Nav />
+
+    <!-- HERO -->
+    <main class="pt-20">
+      <section class="parallax relative min-h-[92vh] flex items-center">
+        <div class="layer" data-parallax="0.22" style="
+          background:
+            radial-gradient(900px 520px at 20% 10%, rgba(200,178,122,.10), transparent 55%),
+            radial-gradient(900px 520px at 85% 0%, rgba(207,216,214,.08), transparent 58%),
+            linear-gradient(180deg, rgba(11,31,23,0.85) 0%, rgba(18,22,23,0.65) 45%, rgba(18,22,23,0.85) 100%),
+            url('/assets/images/hero-placeholder.jpg');
+          background-size: cover;
+          background-position: center;
+          filter: saturate(1.05);
+        ">
+          <video class="absolute inset-0 w-full h-full object-cover opacity-35" autoplay muted loop playsinline>
+            <source src="/assets/video/hanalei-drone.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="relative mx-auto max-w-6xl px-5 w-full">
+          <div class="max-w-3xl">
+            <div class="reveal text-xs uppercase tracking-[0.32em] text-mist/70">Hanalei • Kauai • Sanctuary Church</div>
+            <h1 class="reveal mt-5 font-serif text-5xl md:text-6xl lg:text-7xl text-sand leading-[0.95]">
+              Vital Kauai
+            </h1>
+            <p class="reveal mt-6 text-lg md:text-xl text-mist/80 max-w-2xl">
+              World-class transformation rooted in nature — where vitality, sacred intimacy, and ceremony restore what is true.
+            </p>
+
+            <div class="reveal mt-10 flex flex-col sm:flex-row gap-3">
+              <a href="#apply" class="inline-flex items-center justify-center rounded-full border border-gold/30 bg-gold/10 px-6 py-3 text-sand hover:bg-gold/15 hover:border-gold/45 transition">
+                Apply for Immersion
+              </a>
+              <a href="#work" class="inline-flex items-center justify-center rounded-full border border-sand/15 bg-basalt/30 px-6 py-3 text-sand/85 hover:bg-basalt/45 hover:text-sand transition">
+                Learn More
+              </a>
+            </div>
+
+            <div class="reveal mt-14 flex items-center gap-3 text-xs text-mist/60">
+              <span class="vk-underline w-10"></span>
+              <span>Scroll</span>
+              <span class="opacity-60">↓</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORK: 3 PILLARS -->
+      <Section id="work" eyebrow="Our Work" title="Three Pillars" subtitle="A coherent arc for the whole being — guided by the living intelligence of land, water, and community.">
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="reveal">
+            <PillarCard
+              href="/vitality/"
+              title="Vitality"
+              subtitle="The Physical Body"
+              desc="Detox, nourishment, movement, breath, heat & water — the body as sanctuary and foundation."
+            />
+          </div>
+          <div class="reveal">
+            <PillarCard
+              href="/intimacy/"
+              title="Sacred Intimacy"
+              subtitle="Devotion & Relational Mastery"
+              desc="Co-regulation, polarity, attachment repair, eros, and the practice of love as a living path."
+            />
+          </div>
+          <div class="reveal">
+            <PillarCard
+              href="/nature/"
+              title="Nature Medicine"
+              subtitle="Ceremony & Remembrance"
+              desc="A reverent ceremonial container — mind, body, and soul aligned through immersion and integration."
+            />
+          </div>
+        </div>
+      </Section>
+
+      <!-- ABOUT PREVIEW -->
+      <Section eyebrow="About" title="A Living Sanctuary in Hanalei" subtitle="Vital Kauai is a nature-based church devoted to human coherence — where the body becomes home, love becomes practice, and the land becomes teacher.">
+        <div class="grid gap-6 md:grid-cols-12">
+          <div class="reveal md:col-span-7 rounded-3xl border border-sand/10 bg-basalt/35 p-8 shadow-soft">
+            <h3 class="font-serif text-2xl text-sand">Human Intelligence • Nature Intelligence</h3>
+            <p class="mt-4 text-mist/75 leading-relaxed">
+              We steward immersive experiences designed around vitality, sacred intimacy, and ceremonial relationship with nature —
+              held inside a clear governance structure and guided by practiced care.
+            </p>
+            <div class="mt-6">
+              <a href="/about/" class="inline-flex items-center gap-2 text-sand/85 hover:text-sand transition">
+                <span class="vk-underline w-10"></span>
+                <span>About Us</span>
+                <span class="opacity-60">→</span>
+              </a>
+            </div>
+          </div>
+          <div class="reveal md:col-span-5 rounded-3xl border border-sand/10 bg-sand/5 p-8 shadow-soft">
+            <div class="text-xs uppercase tracking-[0.28em] text-mist/60">In Place</div>
+            <p class="mt-4 text-mist/75 leading-relaxed">
+              Hanalei holds a rare frequency — water, wind, mountain, ocean. We move with reverence for land, culture, and lineage.
+            </p>
+            <div class="mt-6 text-xs text-mist/60">Private, by application.</div>
+          </div>
+        </div>
+      </Section>
+
+      <!-- HOW WE WORK PREVIEW -->
+      <Section eyebrow="Process" title="How We Work" subtitle="Clear steps. Deep preparation. A carefully held immersion. Integration that lands inside real life.">
+        <div class="grid gap-6 md:grid-cols-3">
+          {[
+            ["Inquiry & Fit", "A first conversation clarifies alignment, readiness, and intention."],
+            ["Preparation", "Custom protocols, guidance, and pre-immersion support create a clean entry."],
+            ["Immersion & Integration", "A week-long arc held by stewards and practitioners — followed by aftercare."]
+          ].map(([t, d]) => (
+            <div class="reveal rounded-3xl border border-sand/10 bg-basalt/35 p-7 shadow-soft">
+              <div class="font-serif text-xl text-sand">{t}</div>
+              <p class="mt-3 text-sm text-mist/75 leading-relaxed">{d}</p>
+            </div>
+          ))}
+        </div>
+        <div class="mt-8 reveal">
+          <a href="/how-we-work/" class="inline-flex items-center gap-2 text-sand/85 hover:text-sand transition">
+            <span class="vk-underline w-10"></span>
+            <span>Work With Us</span>
+            <span class="opacity-60">→</span>
+          </a>
+        </div>
+      </Section>
+
+      <!-- TESTIMONIAL -->
+      <section class="mx-auto max-w-6xl px-5 py-14 md:py-18">
+        <Testimonial />
+      </section>
+
+      <!-- CTA -->
+      <section class="mx-auto max-w-6xl px-5 pb-20">
+        <CTA />
+      </section>
+
+      <Footer />
+    </main>
+
+    <script type="module" is:inline>
+      import { initReveal, initParallax } from "../components/motion.js";
+      initReveal();
+      initParallax();
+    </script>
+  </div>
+</BaseLayout>
